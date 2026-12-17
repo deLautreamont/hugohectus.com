@@ -113,3 +113,15 @@ footer {
 .archive p {
   margin-bottom: 12px;
 }
+.archive a:link {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+.archive a:visited {
+  color: #551a8b;
+  text-decoration: underline;
+}
+.project + .project {
+  margin-top: 1.2em;
+}
