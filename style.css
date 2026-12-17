@@ -125,3 +125,37 @@ footer {
 .project + .project {
   margin-top: 1.2em;
 }
+
+
+/* Literary texts */
+
+.reading {
+  max-width: 620px;
+  margin: 48px auto 70px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.reading h1 {
+  font: inherit;
+  margin-bottom: 32px;
+}
+
+.reading p {
+  margin: 0 0 1em;
+}
+
+.reading .fragment {
+  white-space: pre-line;
+}
+
+.reading .separator {
+  margin: 24px 0;
+}
+
+@media (max-width: 600px) {
+  .reading {
+    margin: 32px auto 48px;
+  }
+}
+
