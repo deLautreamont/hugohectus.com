@@ -105,3 +105,11 @@ footer {
     max-height: none;
   }
 }
+
+.project + .project {
+  margin-top: 18px;
+}
+
+.archive p {
+  margin-bottom: 12px;
+}
